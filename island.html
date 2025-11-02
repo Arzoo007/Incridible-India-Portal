@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Incredible India - Indian Islands</title>
+    
+    <style>
+        /* General Body Styles */
+        body {
+            margin: 0;
+            font-family: sans-serif;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        /* --- Hero Section Styles for Indian Islands Page --- */
+        .hero-page-section {
+            position: relative;
+            width: 100vw;
+            height: 100vh;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+
+        .overlay-content {
+            background-color: rgba(0, 0, 0, 0.5);
+            padding: 30px 50px;
+            border-radius: 10px;
+        }
+
+        .main-title {
+            font-size: 4rem;
+            margin: 0;
+        }
+
+        .subtitle {
+            font-size: 1.5rem;
+            margin-top: 10px;
+        }
+
+        /* --- Styles for the Destination Gallery --- */
+        .destination-gallery {
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .gallery-heading {
+            margin-bottom: 40px;
+        }
+
+        .gallery-heading h2 {
+            font-size: 2.5rem;
+            margin: 0;
+        }
+
+        .gallery-heading p {
+            color: #666;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .gallery-item {
+            background-color: white;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+            overflow: hidden;
+            transition: transform 0.3s ease;
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .item-info {
+            padding: 15px;
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Hero Section for Indian Islands Page -->
+    <section class="hero-page-section" style="background-image: url('LAKSHDWEEP.webp');">
+        <div class="overlay-content">
+            <h1 class="main-title">Indian Islands</h1>
+            <p class="subtitle">Paradise in the Oceans</p>
+        </div>
+    </section>
+
+    <!-- Gallery of Indian Island Destinations -->
+    <section class="destination-gallery">
+        <div class="gallery-heading">
+            <h2>Popular Indian Islands</h2>
+            <p>Discover pristine beaches and vibrant marine life.</p>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="ANDMAN.jpeg" alt="Andaman and Nicobar Islands">
+                <div class="item-info">Andaman & Nicobar</div>
+            </div>
+            <div class="gallery-item">
+                <img src="DIU ISLAND.jpeg" alt="Diu Island">
+                <div class="item-info">Diu</div>
+            </div>
+            <div class="gallery-item">
+                <img src="GOA ISLAND.jpeg" alt="Divar Island, Goa">
+                <div class="item-info">Divar Island, Goa</div>
+            </div>
+            <div class="gallery-item">
+                <img src="SUNDERBANS.jpeg" alt="Sunderbans Islands, West Bengal">
+                <div class="item-info">Sunderbans</div>
+            </div>
+        </div>
+                    <a href="lakshadweep.html" class="destination-link">
+    <div class="destination-card">
+            <div class="gallery-item">
+                <img src="LAKSHDWEEP.webp" alt="Lakshadweep Islands">
+                <div class="item-info">Lakshadweep</div>
+                <h2>lakshadweep</h3>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // You can add any JavaScript functionality here.
+        // For example, to make the gallery items clickable.
+        document.querySelectorAll('.gallery-item').forEach(item => {
+            item.addEventListener('click', () => {
+                const destinationName = item.querySelector('.item-info').textContent;
+                console.log(`Clicked on ${destinationName}`);
+                // You could add navigation to a new page here.
+                // window.location.href = `${destinationName.toLowerCase().replace(' ', '-')}.html`;
+            });
+        });
+    </script>
+
+</body>
+</html>

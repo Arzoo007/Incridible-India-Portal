@@ -1,0 +1,348 @@
+ html {
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+}
+
+#hero-section {
+    background-size: cover;
+    background-position: center;
+    transition: background-image 1s ease-in-out;
+}
+    /* Add this to your CSS file */
+html, body {
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth; /* This ensures a smooth scroll effect */
+    font-family: sans-serif;
+    overflow-x: hidden;
+}
+
+#hero-section {
+    height: 100vh; /* Make the hero section take up the full viewport height */
+    width: 100vw;
+    /* ... rest of your hero section styles */
+}
+/* --- NEW: destination Section Styles --- */
+body {
+    margin: 0;
+    font-family: sans-serif;
+    overflow: hidden; /* Prevents scroll bars from appearing */
+}
+
+/* --- Navigation Bar Styles --- */
+.top-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: whitesmoke* Match the background of the image section */
+    border-bottom: 1px solid #ddd; /* A subtle separator */
+}
+
+.nav-links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 15px;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #c7c2c2;
+    font-weight: bold;
+}
+
+.enquire-btn {
+    padding: 10px 20px;
+    background-color: #ff5722;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* --- Main Content Container --- */
+.main-content-container {
+    display: flex;
+    width: 100vw;
+    height: calc(100vh - 56px); /* Subtract nav bar height */
+}
+
+/* --- Image Section Styles --- */
+.image-section {
+    position: relative;
+    flex: 2; /* Takes up 2/3 of the space */
+    height: 100%;
+    overflow: hidden;
+}
+
+.main-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.image-overlay-text {
+    position: absolute;
+    bottom: 30px; /* Position it at the bottom left */
+    left: 30px;
+    color: white;
+}
+
+.image-overlay-text h2 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin: 0;
+}
+
+.image-overlay-text h1 {
+    font-size: 1.5rem;
+    margin: 0;
+}
+
+/* --- Categories Section Styles --- */
+.categories-section {
+    flex: 1; /* Takes up 1/3 of the space */
+    background-color: #f0f2f5;
+    padding: 20px;
+    height: 100%;
+    overflow-y: auto; /* Allows scrolling if categories don't fit */
+}
+
+.section-title {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.category-grid {
+    display: grid;
+    gap: 15px;
+}
+
+.category-box {
+    background-color: white;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    font-weight: bold;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+* General Body and Font Styles */
+body {
+    margin: 0;
+    font-family: sans-serif;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+    background-color: #f0f2f5;
+}
+
+/* --- Hero Section Styles --- */
+.hero-page-section {
+    position: relative;
+    text-align: center;
+    width: 100vw;
+    height: 100vh;
+    background-image: url('');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+
+.overlay-content {
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 40px 60px;
+    border-radius: 10px;
+}
+
+.main-title {
+    font-size: 4.5rem;
+    margin: 0;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.subtitle {
+    font-size: 1.8rem;
+    margin-top: 10px;
+}
+
+/* --- Content Section Styles --- */
+.content-section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.section-heading {
+    margin-bottom: 40px;
+}
+
+.section-heading h2 {
+    font-size: 2.5rem;
+    margin: 0;
+    color: #333;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.content-card {
+    background-color: rgba(255, 255, 255, 0.778);
+    border-radius: 15px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    text-align: left;
+    transition: transform 0.3s ease;
+}
+
+.content-card:hover {
+    transform: translateY(-8px);
+}
+
+.card-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.card-content h3 {
+    font-size: 1.8rem;
+    margin-top: 0;
+    color: #ff5722;
+}
+
+.card-content p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #555;
+}
+<!--Booking-Section-->
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f2f5;
+    color: #333;
+}
+
+.top-bar {
+    background-color: #2c3e50;
+    color: white;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hero-section {
+    background-image: url('North-India.jpg');
+    background-size: cover;
+    background-position: center;
+    padding: 100px 20px;
+    color: whitesmoke
+
+
+}
+.hero-content {
+    background-color: rgba(0,0,0,.5);
+    padding: 20px;
+    border-radius: 8px;
+    max-width: 800px;
+    margin: auto;
+}
+
+.hero-content h1 {
+    font-size: 3em;
+    margin-top: 0;
+    letter-spacing: 2px;
+}
+
+ .booking-section {
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            max-width: 1000px;
+            margin: -50px auto 20px;
+            position: relative;
+            z-index: 10;
+        }
+
+        .travel-tabs {
+            display: flex;
+            justify-content: space-around;
+            border-bottom: 2px solid #eee;
+            margin-bottom: 20px;
+        }
+
+        .travel-tabs .tab {
+            background: none;
+            border: none;
+            padding: 15px 20px;
+            cursor: pointer;
+            font-size: 1.1em;
+            color: #888;
+            transition: color 0.3s;
+        }
+
+        .travel-tabs .tab.active {
+            color: #e74c3c;
+            border-bottom: 3px solid #e74c3c;
+        }
+
+        .bus-search-form {
+            padding: 20px;
+        }
+
+        .input-row {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .input-group {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .input-group label {
+            font-size: 0.9em;
+            color: #666;
+            margin-bottom: 5px;
+        }
+
+        .input-group input {
+            border: 1px solid #ccc;
+            padding: 10px;
+            border-radius: 5px;
+            font-size: 1em;
+        }
+
+        .search-button {
+            background-color: #3498db;
+            color: white;
+            border: none;
+            padding: 15px 50px;
+            font-size: 1.2em;
+            border-radius: 5px;
+            cursor: pointer;
+            display: block;
+            margin: 0 auto;
+        }

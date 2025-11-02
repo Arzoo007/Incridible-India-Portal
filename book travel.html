@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Booking</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+            background-image: url('http://googleusercontent.com/file_content/deaf4177-8d0f-40f3-9573-193279803d78');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            position: relative;
+        }
+        /* A semi-transparent overlay for readability */
+        body::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.4); /* Adjust opacity here */
+            z-index: -1;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 min-h-screen flex items-center justify-center p-4">
+
+    <!-- The main container for the entire application -->
+    <div id="app-container" class="bg-white p-8 md:p-12 rounded-3xl shadow-2xl w-full max-w-2xl text-center flex flex-col items-center">
+
+        <!-- Initial welcome section with the booking button -->
+        <div id="intro-section" class="space-y-6 transition-opacity duration-500 ease-in-out opacity-100">
+            <h1 class="text-4xl md:text-5xl font-extrabold text-gray-800 leading-tight">Your Adventure Awaits</h1>
+            <p class="text-lg md:text-xl text-gray-600 max-w-md mx-auto">Click below to start your journey and book your next unforgettable trip.</p>
+            <button id="book-button" class="mt-8 px-8 py-4 bg-indigo-600 text-white font-bold rounded-full shadow-lg hover:bg-indigo-700 transition-transform transform hover:scale-105 focus:outline-none focus:ring-4 focus:ring-indigo-500 focus:ring-opacity-50">
+                Book Your Travel
+            </button>
+        </div>
+
+        <!-- Registration Form Section (initially hidden) -->
+        <div id="register-section" class="w-full hidden space-y-6 transition-opacity duration-500 ease-in-out opacity-0">
+            <h2 class="text-3xl font-extrabold text-gray-800">Register to Continue</h2>
+            <form id="register-form" class="space-y-4">
+                <div>
+                    <input type="text" id="name" placeholder="Full Name" required class="w-full px-6 py-4 border-2 border-gray-300 rounded-xl focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 transition-colors duration-200 ease-in-out">
+                </div>
+                <div>
+                    <input type="email" id="email" placeholder="Email Address" required class="w-full px-6 py-4 border-2 border-gray-300 rounded-xl focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 transition-colors duration-200 ease-in-out">
+                </div>
+                <div>
+                    <input type="password" id="password" placeholder="Password" required class="w-full px-6 py-4 border-2 border-gray-300 rounded-xl focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 transition-colors duration-200 ease-in-out">
+                </div>
+                <p id="error-message" class="text-red-500 text-sm font-medium hidden"></p>
+                <button type="submit" class="mt-4 w-full px-8 py-4 bg-indigo-600 text-white font-bold rounded-full shadow-lg hover:bg-indigo-700 transition-transform transform hover:scale-105 focus:outline-none focus:ring-4 focus:ring-indigo-500 focus:ring-opacity-50">
+                    Complete Registration
+                </button>
+            </form>
+        </div>
+
+        <!-- Main Content Section (initially hidden) -->
+        <div id="main-content" class="w-full hidden space-y-6 transition-opacity duration-500 ease-in-out opacity-0">
+            <h2 class="text-3xl font-extrabold text-gray-800">Welcome to Our Home Page!</h2>
+            <p class="text-lg text-gray-600">You have successfully registered and can now view our exclusive travel content.</p>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const bookButton = document.getElementById('book-button');
+            const introSection = document.getElementById('intro-section');
+            const registerSection = document.getElementById('register-section');
+            const registerForm = document.getElementById('register-form');
+            const mainContent = document.getElementById('main-content');
+            const errorMessage = document.getElementById('error-message');
+            
+            // State variable to track if the user is registered
+            let isRegistered = false;
+
+            // Function to handle the form submission
+            const handleRegistration = (event) => {
+                event.preventDefault(); // Prevent the default form submission
+                
+                // Get form inputs
+                const name = document.getElementById('name').value.trim();
+                const email = document.getElementById('email').value.trim();
+                const password = document.getElementById('password').value.trim();
+
+                // Simple validation check
+                if (name && email && password) {
+                    // Set the state to true, indicating successful registration
+                    isRegistered = true;
+                    // Hide the error message
+                    errorMessage.classList.add('hidden');
+                    // Hide the registration form with a fade-out effect
+                    registerSection.classList.remove('opacity-100');
+                    registerSection.classList.add('opacity-0');
+
+                    // Wait for the fade-out transition to complete before changing display
+                    setTimeout(() => {
+                        registerSection.classList.add('hidden');
+                        // Show the main content with a fade-in effect
+                        mainContent.classList.remove('hidden');
+                        setTimeout(() => {
+                            mainContent.classList.remove('opacity-0');
+                            mainContent.classList.add('opacity-100');
+                        }, 50); // Small delay to allow for display change
+                    }, 500); // Wait for the 500ms transition
+                } else {
+                    // Show error message if validation fails
+                    errorMessage.textContent = 'Please fill out all fields.';
+                    errorMessage.classList.remove('hidden');
+                }
+            };
+            
+            // Add click event listener to the "Book Your Travel" button
+            bookButton.addEventListener('click', () => {
+                // Check the registration state
+                if (!isRegistered) {
+                    // If not registered, hide the intro and show the registration form
+                    introSection.classList.remove('opacity-100');
+                    introSection.classList.add('opacity-0');
+
+                    setTimeout(() => {
+                        introSection.classList.add('hidden');
+                        registerSection.classList.remove('hidden');
+                        setTimeout(() => {
+                            registerSection.classList.remove('opacity-0');
+                            registerSection.classList.add('opacity-100');
+                        }, 50);
+                    }, 500);
+                } else {
+                    // If already registered, hide the intro and show the main content
+                    introSection.classList.remove('opacity-100');
+                    introSection.classList.add('opacity-0');
+
+                    setTimeout(() => {
+                        introSection.classList.add('hidden');
+                        mainContent.classList.remove('hidden');
+                        setTimeout(() => {
+                            mainContent.classList.remove('opacity-0');
+                            mainContent.classList.add('opacity-100');
+                        }, 50);
+                    }, 500);
+                }
+            });
+
+            // Add event listener to the registration form for submission
+            registerForm.addEventListener('submit', handleRegistration);
+        });
+    </script>
+
+</body>
+</html>
+

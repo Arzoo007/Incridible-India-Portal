@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Incredible India - South India</title>
+    
+    <style>
+        /* General Body Styles */
+        body {
+            margin: 0;
+            font-family: sans-serif;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        /* --- Hero Section Styles for South India Page --- */
+        .hero-page-section {
+            position: relative;
+            width: 100vw;
+            height: 100vh;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+
+        .overlay-content {
+            background-color: rgba(0, 0, 0, 0.5);
+            padding: 30px 50px;
+            border-radius: 10px;
+        }
+
+        .main-title {
+            font-size: 4rem;
+            margin: 0;
+        }
+
+        .subtitle {
+            font-size: 1.5rem;
+            margin-top: 10px;
+        }
+
+        /* --- Styles for the Destination Gallery --- */
+        .destination-gallery {
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .gallery-heading {
+            margin-bottom: 40px;
+        }
+
+        .gallery-heading h2 {
+            font-size: 2.5rem;
+            margin: 0;
+        }
+
+        .gallery-heading p {
+            color: #666;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .gallery-item {
+            background-color: white;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+            overflow: hidden;
+            transition: transform 0.3s ease;
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .item-info {
+            padding: 15px;
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero-page-section" style="background-image: url('pondicheri.jpeg');">
+        <div class="overlay-content">
+            <h1 class="main-title">South India</h1>
+            <p class="subtitle">A Journey Through Tropical Splendor</p>
+        </div>
+    </section>
+
+    <section class="destination-gallery">
+        <div class="gallery-heading">
+            <h2>Destinations of South India</h2>
+            <p>Explore the stunning landscapes and rich culture of the south.</p>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="kerala-backwaters.jpg" alt="Kerala Backwaters">
+                <div class="item-info">Kerala Backwaters</div>
+            </div>
+            <div class="gallery-item">
+                <img src="maduri.jpg" alt="Madurai Temple">
+                <div class="item-info">Madurai Temple</div>
+            </div>
+             
+            <div class="gallery-item">
+                <img src="pondicheri.jpeg" alt="Pondicherry">
+                <div class="item-info">Pondicherry</div>
+            </div>
+
+             <div class="gallery-item"></div>
+            <a href="goa.html">
+                <div class="destination-card">
+            <img src="GOA ISLAND.jpeg" alt="Goa">
+            <div class="item-info">Goa</div>
+        </div>
+        </a>
+        </div>
+    </section>
+
+</body>
+</html>

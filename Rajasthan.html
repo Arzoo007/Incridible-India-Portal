@@ -1,0 +1,158 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Incredible India - Rajasthan</title>
+</a>
+    <style>
+        /* General Body Styles */
+        body {
+            margin: 0;
+            font-family: sans-serif;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        /* --- Hero Section Styles for Rajasthan Page --- */
+        .hero-page-section {
+            position: relative;
+            width: 100vw;
+            height: 100vh;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+
+        .overlay-content {
+            background-color: rgba(0, 0, 0, 0.5);
+            padding: 30px 50px;
+            border-radius: 10px;
+        }
+
+        .main-title {
+            font-size: 4rem;
+            margin: 0;
+        }
+
+        .subtitle {
+            font-size: 1.5rem;
+            margin-top: 10px;
+        }
+
+        /* --- Styles for the Destination Gallery --- */
+        .destination-gallery {
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .gallery-heading {
+            margin-bottom: 40px;
+        }
+
+        .gallery-heading h2 {
+            font-size: 2.5rem;
+            margin: 0;
+        }
+
+        .gallery-heading p {
+            color: #666;
+        }
+
+        .gallery-grid {
+            display: grid;
+            flex-wrap: wrap;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .gallery-item {
+            background-color: white;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+            overflow: hidden;
+            transition: transform 0.3s ease;
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .item-info {
+            padding: 15px;
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Hero Section for Rajasthan Page -->
+    <section class="hero-page-section" style="background-image: url('HAWAMAHAL.jpg');">
+        <div class="overlay-content">
+            <h1 class="main-title">Rajasthan</h1>
+            <p class="subtitle">The Land of Kings and Palaces</p>
+        </div>
+    </section>
+
+    <!-- Gallery of Rajasthan Destinations -->
+    <section class="destination-gallery">
+        <div class="gallery-heading">
+            <h2>Destinations of Rajasthan</h2>
+            <p>Explore the vibrant cities, majestic forts, and golden deserts of this royal state.</p>
+        </div>
+            <div class="gallery-item">
+                <img src="UDA.jpg" alt="Udaipur">
+                <div class="item-info">Udaipur</div>
+            </div>
+            <div class="gallery-item">
+                <img src="JAI.jpg" alt="Jaisalmer Fort">
+                <div class="item-info">Jaisalmer</div>
+            </div>
+            <div class="gallery-item">
+                <img src="JOD.webp" alt="Mehrangarh Fort, Jodhpur">
+                <div class="item-info">Jodhpur</div>
+            </div>
+            <div class="gallery-item">
+                <img src="MAB.jpg" alt="Mount Abu">
+                <div class="item-info">Mount Abu</div>
+            </div>
+             </div>
+    <a href="jaipur.html">
+        <div class="destination-card">
+            <div class="gallery-item"></div>
+            <img src="HWA.jpg" alt="Hawa Mahal, Jaipur">
+            <div class="item-info">Jaipur</div>
+            <h3>Hawa Mahal, Jaipur</h3>
+        </div>
+    </a>
+        </div>
+    </section>
+
+    <script>
+        // You can add any JavaScript functionality here.
+        // For example, to make the gallery items clickable.
+        document.querySelectorAll('.gallery-item').forEach(item => {
+            item.addEventListener('click', () => {
+                const destinationName = item.querySelector('.item-info').textContent;
+                console.log(`Clicked on ${destinationName}`);
+                // You could add navigation to a new page here.
+                // window.location.href = `${destinationName.toLowerCase().replace(' ', '-')}.html`;
+            });
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Incredible India Digital Portal - Buses</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f2f5;
+            color: #333;
+        }
+
+        .top-bar {
+            background-color: #2c3e50;
+            color: white;
+            padding: 10px 20px;
+        }
+
+        .hero-section {
+            background-image: url('C:\Users\smile\OneDrive\Desktop\ee');
+            background-position: center;
+            padding: 100px 20px;
+            color: white;
+            text-align: center;
+        }
+
+        .hero-content {
+            background-color: rgba(0, 0, 0, 0.5);
+            padding: 20px;
+            border-radius: 8px;
+            max-width: 800px;
+            margin: auto;
+        }
+
+        .hero-content h1 {
+            font-size: 3em;
+            margin: 0;
+            letter-spacing: 2px;
+        }
+
+        .booking-section {
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            max-width: 1000px;
+            margin: -50px auto 20px;
+            position: relative;
+            z-index: 10;
+        }
+
+        .travel-tabs {
+            display: flex;
+            justify-content: space-around;
+            border-bottom: 2px solid #eee;
+            margin-bottom: 20px;
+        }
+
+        .travel-tabs .tab {
+            background: none;
+            border: none;
+            padding: 15px 20px;
+            cursor: pointer;
+            font-size: 1.1em;
+            color: #888;
+            transition: color 0.3s;
+        }
+
+        .travel-tabs .tab.active {
+            color: #e74c3c;
+            border-bottom: 3px solid #e74c3c;
+        }
+
+        .bus-search-form {
+            padding: 20px;
+        }
+
+        .input-row {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .input-group {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .input-group label {
+            font-size: 0.9em;
+            color: #666;
+            margin-bottom: 5px;
+        }
+
+        .input-group input {
+            border: 1px solid #ccc;
+            padding: 10px;
+            border-radius: 5px;
+            font-size: 1em;
+        }
+
+        .search-button {
+            background-color: #3498db;
+            color: white;
+            border: none;
+            padding: 15px 50px;
+            font-size: 1.2em;
+            border-radius: 5px;
+            cursor: pointer;
+            display: block;
+            margin: 0 auto;
+        }
+    </style>
+</head>
+<body>
+    <header class="top-bar">
+        <div class="logo">INCREDIBLE INDIA DIGITAL PORTAL</div>
+    </header>
+
+    <main class="hero-section">
+        <div class="hero-content">
+            <h2>Inspired?</h2>
+            <h1>GET STARTED</h1>
+        </div>
+    </main>
+
+    <section class="booking-section">
+        <div class="booking-container">
+            <nav class="travel-tabs">
+                <button class="tab">✈️ Flights</button>
+                <button class="tab">🚆 Trains</button>
+                <button class="tab active">🚌 Buses</button>
+                <button class="tab">🚕 Cabs</button>
+                <button class="tab">🏨 Accommodations</button>
+                <button class="tab">🤝 Travel Partners</button>
+            </nav>
+
+            <div class="bus-search-form">
+                <div class="input-row">
+                    <div class="input-group">
+                        <label for="origin">From</label>
+                        <input type="text" id="origin" placeholder="Origin">
+                    </div>
+                    <div class="input-group">
+                        <label for="destination">To</label>
+                        <input type="text" id="destination" placeholder="Destination">
+                    </div>
+                    <div class="input-group">
+                        <label for="travel-date">Travel date</label>
+                        <input type="text" id="travel-date" value="Sun, 31 Aug, 25">
+                    </div>
+                </div>
+                <button class="search-button">Search</button>
+            </div>
+        </div>
+    </section>
+</body>
+</html>

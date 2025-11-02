@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>nature Page</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            overflow: hidden; /* Prevents scrollbars */
+        }
+
+        .slideshow-container {
+            position: relative;
+            width: 100vw;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        .my-slides {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            display: none;
+        }
+
+        .my-slides img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; /* Ensures the image covers the entire container */
+        }
+
+        .text {
+            color: white;
+            font-size: 5vw;
+            position: absolute;
+            bottom: 25%; /* Adjust as needed for proper text positioning */
+            left: 50%;
+            transform: translateX(-50%);
+            text-align: center;
+            line-height: 1.2;
+            font-weight: bold;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+        }
+
+        /* Fade animation */
+        .fade {
+            animation-name: fade;
+            animation-duration: 2.5s;
+        }
+
+        @keyframes fade {
+            from { opacity: .4 }
+            to { opacity: 1 }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="slideshow-container">
+
+        <div class="my-slides fade">
+            <img src="https://lp-cms-production.imgix.net/2021-01/GettyRF_450207051.jpg?auto=compress&format=auto&fit=crop&q=50&w=1200&h=800" alt="Himalayas">
+            <div class="text">From the heaven-touching<br>Himalayas</div>
+        </div>
+
+        <div class="my-slides fade">
+            <img src="https://assets.simplotel.com/simplotel/image/upload/w_3328,h_5000/x_0,y_1676,w_3328,h_3324,r_0,c_crop,q_80,fl_progressive/w_500,f_auto,c_fit/hotel-polo-towers/ranit-chakraborty-scLn5Oj_IoM-unsplash_lspe0l" alt="Sohra">
+            <div class="text">to the majestic waterfalls of <br>Sohra</div>
+        </div>
+
+        <div class="my-slides fade">
+            <img src="https://vistaholictravels.com/wp-content/uploads/2024/07/gulmarg-in-winter-4-1.jpg" alt="Gulmarg">
+            <div class="text">to the snow paradise of<br>Gulmarg</div>
+        </div>
+        <div class="my-slides fade">
+            <img src="https://images.pexels.com/photos/16498513/pexels-photo-16498513.jpeg?cs=srgb&dl=pexels-soubhagya23-16498513.jpg&fm=jpg" alt="Dal lake">
+            <div class="text">to the tranquil beauty of<br>Dal Lake</div>
+        </div>
+    </div>
+
+    <script>
+        let slideIndex = 0;
+        showSlides();
+
+        function showSlides() {
+            let i;
+            let slides = document.getElementsByClassName("my-slides");
+            for (i = 0; i < slides.length; i++) {
+                slides[i].style.display = "none";
+            }
+            slideIndex++;
+            if (slideIndex > slides.length) {
+                slideIndex = 1;
+            }
+            slides[slideIndex - 1].style.display = "block";
+            setTimeout(showSlides, 3000); // Change image every 3 seconds
+        }
+    </script>
+
+</body>
+</html>
